@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/layout_toolbar"/>
+
+
+
+    <ScrollView
+        android:id="@+id/txt_content_news"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/btn_next"
+        app:layout_constraintTop_toBottomOf="@+id/toolbar">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="match_parent"
+                android:layout_height="330dp"
+                app:srcCompat="@drawable/rapat"
+                tools:layout_editor_absoluteX="0dp"
+                tools:layout_editor_absoluteY="72dp" />
+
+            <TextView
+
+                android:id="@+id/Rapat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Berita Acara Rapat Koordinasi Program Bersama"
+                android:textSize="30dp"
+                android:textStyle="bold"
+                tools:layout_editor_absoluteX="15dp"
+                tools:layout_editor_absoluteY="385dp"
+                app:layout_constraintTop_toBottomOf="@id/imageView"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pada hari Rabu, 15 Juli 2020, pukul 09.00–11.00 WIB, bertempat di Ruang Rapat Utama, Gedung A, Kantor Pusat PT ABC, telah dilaksanakan rapat koordinasi antara PT ABC dan PT XYZ. Rapat ini dihadiri oleh Bapak A (Direktur Utama PT ABC), Bapak B (Direktur Keuangan PT ABC), Bapak C (Direktur Operasional PT ABC), Bapak D (Manajer Proyek PT XYZ), dan Bapak E (Konsultan PT XYZ). Dalam rapat tersebut, dibahas mengenai rencana kerja dan jadwal pelaksanaan proyek bersama antara kedua perusahaan, termasuk alokasi anggaran dan pembagian tanggung jawab. Setelah melalui diskusi, disepakati bahwa proyek bersama akan dimulai pada tanggal 1 Agustus 2020, dengan PT ABC menanggung 60% dari total anggaran proyek dan PT XYZ menanggung 40% sisanya. Direktur Operasional PT ABC dan Manajer Proyek PT XYZ akan bertanggung jawab atas pelaksanaan proyek ini. Demikian berita acara ini dibuat untuk dapat digunakan sebagaimana mestinya."
+                android:textSize="20dp"
+                tools:layout_editor_absoluteX="16dp"
+                tools:layout_editor_absoluteY="431dp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5" />
+
+    <Button
+        android:id="@+id/btn_next"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:text="Selanjutnya"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/guideline2"
+        />
+    <Button
+        android:id="@+id/btn_prev"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="Sebelumnya"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/guideline2"
+        app:layout_constraintStart_toStartOf="parent"
+         />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
